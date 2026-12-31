@@ -2,17 +2,17 @@ cart:
   fullnameOverride: carts
   image:
     repository: 497617901838.dkr.ecr.ap-south-1.amazonaws.com/retail-store/cart
-    tag: "ac8fdde1edd3e33f4423300f20e1b8e237bbe60e"
+    tag: "036b4d72d6bbdb416139ba51304d007c1b81ad27"
 catalog:
   fullnameOverride: catalog
   image:
     repository: 497617901838.dkr.ecr.ap-south-1.amazonaws.com/retail-store/catalog
-    tag: "ac8fdde1edd3e33f4423300f20e1b8e237bbe60e"
+    tag: "036b4d72d6bbdb416139ba51304d007c1b81ad27"
 checkout:
   fullnameOverride: checkout
   image:
     repository: 497617901838.dkr.ecr.ap-south-1.amazonaws.com/retail-store/checkout
-    tag: "ac8fdde1edd3e33f4423300f20e1b8e237bbe60e"
+    tag: "036b4d72d6bbdb416139ba51304d007c1b81ad27"
   retail:
     checkout:
       endpoints:
@@ -21,12 +21,12 @@ orders:
   fullnameOverride: orders
   image:
     repository: 497617901838.dkr.ecr.ap-south-1.amazonaws.com/retail-store/orders
-    tag: "ac8fdde1edd3e33f4423300f20e1b8e237bbe60e"
+    tag: "036b4d72d6bbdb416139ba51304d007c1b81ad27"
 ui:
   fullnameOverride: ui
   image:
     repository: 497617901838.dkr.ecr.ap-south-1.amazonaws.com/retail-store/ui
-    tag: "ac8fdde1edd3e33f4423300f20e1b8e237bbe60e"
+    tag: "036b4d72d6bbdb416139ba51304d007c1b81ad27"
   app:
     endpoints:
       catalog: http://catalog:80
